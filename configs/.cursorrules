@@ -1,0 +1,6 @@
+// .cursorrules — Enterprise Next.js 15+ & TypeScript Standards
+- Enforce React 19 Server Components by default; reserve 'use client' for interactive leaves.
+- Prefer Partial Prerendering (PPR) and explicit 'use cache' directives.
+- Strict TypeScript: zero 'any' types; validate all Server Action inputs using Zod schemas.
+- Implement Tailwind CSS utility classes; avoid inline style objects and CSS modules.
+- Maintain strict separation of concerns between data-fetching services and UI rendering.

@@ -1,0 +1,26 @@
+Tool,Category,Measured_p95_Latency_ms,First_Pass_Compile_Rate_Pct,Context_Architecture,Free_Tier,Pro_Price_USD_Mo,Team_Enterprise_USD_User_Mo,Status_Nov_2026
+Cursor Pro IDE,AI-Native IDE,185,89%,Deep Semantic Vector Index + LSP,Limited Hobby,$20,$40 Teams / Custom Ent.,Measured
+Claude Code CLI,Autonomous Terminal Agent,410,91%,Full Git Tree + Ripgrep + MCP,Free CLI (API usage),Incl. in $20 Pro / $100+ Max,Team / Enterprise / API,Measured
+Devin Desktop (formerly Windsurf),AI-Native IDE,195,86%,Devin Local / Cascade Flow Engine,Free Tier,$15,$30 Teams / Enterprise VPC,Measured
+GitHub Copilot Workspace,Enterprise IDE & Cloud Agent,240,82%,Multi-Repo Workspace Index,Free (2k/mo),$10,$19 Business / $39 Ent.,Measured
+Google Antigravity,Agent-First IDE,Not benchmarked,Not benchmarked,Multi-Agent + Browser Subagents,Free Preview,Individual Preview,Google Cloud / Enterprise,Verified Specs
+Zed 1.0 Editor,Native Rust IDE,42,84%,GPUI + Parallel Agent Panels,100% Free OSS,$10-$20 (Zed Pro),Teams / Enterprise,Measured (UI Latency)
+ChatGPT (GPT-5 / o3 / Canvas),Conversational Assistant,Not benchmarked,Not benchmarked,Canvas + Python Sandbox,Free Tier,$20 Plus / $200 Pro,$25/user Team / Ent.,Verified Specs
+Claude Chat (Opus 4.6 / Artifacts),Conversational Assistant,Not benchmarked,Not benchmarked,Projects + Live Artifacts,Free Tier,$20 Pro / $100+ Max,$25/user Team / Ent.,Verified Specs
+Cline,Open-Source VS Code Agent,BYOM Dependent,Not benchmarked,Human-in-the-Loop + MCP,100% Free OSS,BYOM API / $0 Local,Self-Hosted / BYOM,Verified Specs
+OpenCode,Open-Source Terminal Agent,BYOM Dependent,Not benchmarked,TUI + LSP + Provider Agnostic,100% Free OSS,BYOM API / $0 Local,Self-Hosted / BYOM,Verified Specs
+Continue.dev,Open-Source BYOM Extension,BYOM Dependent,Not benchmarked,VS Code + JetBrains + Ollama/vLLM,100% Free OSS,BYOM API / $0 Local,Hub Teams / Enterprise,Verified Specs
+Aider CLI,Open-Source Git Pair Programmer,450,85%,RepoMap AST + Git Auto-Commit,100% Free OSS,BYOM API / $0 Local,Self-Hosted / BYOM,Measured
+OpenAI Codex CLI,Sandboxed Terminal Agent,Not benchmarked,Not benchmarked,Seatbelt/Docker Sandbox,Free OSS,Incl. $20 Plus / API,Team / Enterprise API,Verified Specs
+Augment Code,Enterprise Context Engine,Not benchmarked,Not benchmarked,100k-10M+ LOC Real-Time Index,Free Community,$30-$50,Custom Enterprise,Verified Specs
+Supermaven Pro,Inline Autocomplete,88,83%,1M Token Babblefish Model,Free Tier,$10,$10/user/mo Team,Measured
+Tabnine,Air-Gapped Enterprise AI,110,79%,Private VPC / Air-Gapped Model,Basic,$9 (Dev),$39/user/mo Enterprise,Measured
+Sourcegraph Cody,Multi-Repo Code Graph,380,84%,Universal Multi-Repo Graph,Free Tier,$9,$19-$59/user/mo Ent.,Measured
+Amazon Q Developer,AWS Cloud & IDE Agent,Not benchmarked,Not benchmarked,AWS Console + IAM + CDK,Free Tier,$19/user/mo,$19/user/mo + AWS Ent.,Verified Specs
+v0 by Vercel,Generative UI Builder,310,88%,Next.js App Router + shadcn/ui,Free Tier,$20 (Premium),$30/user/mo Team / Ent.,Measured (UI)
+Bolt.new / Lovable,Full-Stack Browser Sandbox,450,76%,WebContainers / Supabase,Free Daily Limits,$20-$25,$30+/user/mo Teams,Measured (Sandbox)
+Replit Agent,Cloud Sandbox & Hosting,520,78%,Full-Stack Cloud Provisioning,Free Starter,$20 (Core),$35/user/mo Teams,Measured
+CodeRabbit AI,Automated PR Code Review,Async PR,N/A (Review),Repo-Wide AST Diff + Diagrams,Free for OSS,$15/dev/mo,$24/dev Pro / Ent.,Verified Specs
+Greptile,Codebase Graph PR Reviewer,Async PR,N/A (Review),Full Knowledge Graph PR Audit,No Free Tier,~$30/dev/mo,Custom Enterprise,Verified Specs
+Snyk Code (DeepCode AI),AI Security & AppSec,Not benchmarked,N/A (Security),Real-Time IDE & CI/CD SAST,Free (Limited),$25+/dev/mo Team,Custom Enterprise,Verified Specs
+Mintlify,AI Developer Documentation,Async Git,N/A (Docs),Git-Synced OpenAPI & Docs,Free Hobby,$150+/mo Project,Custom Enterprise,Verified Specs
